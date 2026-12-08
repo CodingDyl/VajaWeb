@@ -21,11 +21,13 @@ import CategoryGallery from './pages/gallery/category/[slug]'
 import { ThreeDGallery } from './pages/gallery/ThreeDGallery'
 import ThankYou from './pages/contact/thank-you/ThankYou'
 import NotFound from './pages/NotFound'
+import HolidayClosureNotice from './components/HolidayClosureNotice'
 
 function App() {
   return (
     <MantineProvider>
       <Router>
+        <HolidayClosureNotice />
         <Routes>
           <Route path="/" element={<HomeLayout />} />
           <Route path="/products" element={<Products />} />
